@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:24:29.525Z",
+  "lastUpdated": "2026-12-01T04:02:02.878Z",
   "items": [
     {
       "id": "feed-UGxheWVycyB0byBXYXRjaDogRUNO",
@@ -110,16 +110,6 @@
       "category": "local",
       "date": "2026-11-20",
       "summary": "Hayward vs San Jose - Girls Varsity Soccer 11/19/2026 | Watch Live & On Demand NFHS Network"
-    },
-    {
-      "id": "feed-VmFsbGV5IENocmlzdGlhbiBIaWdo",
-      "title": "Valley Christian High School (San Jose, CA) Girls Soccer",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR0RmVFdtYXdKZ0pVNWZadmRaSDlUTFhhNE9LY2lXOC1yR3ZzUGFzcVpRdTVhMndPZnRpLXk2U0hKMG05NEN0OW5DVEJtQ1pzcldEOEJtSFp2OW93VVQteXZqNUhRaW5oQlo1OENSdVN6RkwyOHlFVHJYUDAydVQ1cWtuRzAzVXl2TjdZ?oc=5",
-      "source": "MaxPreps",
-      "sourceUrl": "https://news.google.com",
-      "category": "local",
-      "date": "2026-11-19",
-      "summary": "Valley Christian High School (San Jose, CA) Girls Soccer MaxPreps"
     },
     {
       "id": "feed-TWNDbGF0Y2h5IEhpZ2ggU2Nob29s",
@@ -240,6 +230,16 @@
       "category": "local",
       "date": "2026-11-15",
       "summary": "San Mateo vs South San Francisco Girls Soccer - Feb 5, 2026 Sports Illustrated"
+    },
+    {
+      "id": "feed-RXZlcnl0aGluZyBZb3UgTmVlZCB0",
+      "title": "Everything You Need to Know: MLS NEXT Regional Qualifier",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORTcxY0JkcV9rVlFPZmhGTk9zOFdESG85TnJTVFZEYVR3dVVacFNtcFdHeDRScGtleTNwTDVYdXZZSmpiZGkwSkJyZS02WE02QUxnVXJRb1AxWWFHMTlGbXZtZ2h1QmstT2RZTEFBZW5UZC1pUHV0UmxFcXI4dTVIbDhTdk1lRW83a1Y0RHRR0gGeAUFVX3lxTE5JR3lhNjR2VVQ4M3ZGdGlBX0VhM0gyY0xISThZZGxqMGV1eS1yV0JpekNscFhyaUs1NWJtMzlQaEU5ZnNhV2J0djA1Ym1CZUJLZnlyYXphNVRfZEhpdG81dmV6ajFjZWlubUwxb3FVbDlfcTJoMmxndGV6WHpVdEg2WXVoZzdyRzNleE5CekVwQjVCT21DT1N3X2tJaXFR?oc=5",
+      "source": "Cal North",
+      "sourceUrl": "https://news.google.com",
+      "category": "local",
+      "date": "2026-10-29",
+      "summary": "Everything You Need to Know: MLS NEXT Regional Qualifier Cal North"
     }
   ]
 }
