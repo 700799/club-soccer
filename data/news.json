@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T03:05:17.935Z",
+  "lastUpdated": "2026-12-09T00:13:49.840Z",
   "items": [
     {
       "id": "feed-UmVjcnVpdGluZyBSb3VuZHVwOiBE",
@@ -32,6 +32,16 @@
       "summary": "Andrew Hill vs San Jose - Girls Junior Varsity Soccer 01/12/2027 | Watch Live & On Demand NFHS Network"
     },
     {
+      "id": "feed-QW5kcmV3IEhpbGwgdnMgU2FuIEpv",
+      "title": "Andrew Hill vs San Jose - Boys Junior Varsity Soccer 02/12/2027 | Watch Live & On Demand",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVkE3NUpqOWg0RUE1S244bjB5Nnh3Z1RkYzM3R3hkcmJNRERIRE1BaXA2Q3IwaDh3aE0tWEFwcnJKcmYxejJNeUZ5a1hJWG1iVHE5RlNoZVV6Zi1jUGRFRklrXzF1enB1NWFuWjZhOHVvZV8tTUhSZWcyU3NjM2ExUExxMWwtNVNKbFpSWQ?oc=5",
+      "source": "NFHS Network",
+      "sourceUrl": "https://news.google.com",
+      "category": "local",
+      "date": "2026-12-06",
+      "summary": "Andrew Hill vs San Jose - Boys Junior Varsity Soccer 02/12/2027 | Watch Live & On Demand NFHS Network"
+    },
+    {
       "id": "feed-VW5pdmVyc2l0eSBIaWdoIFNjaG9v",
       "title": "University High School (San Francisco, CA) Girls Soccer",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOGtjRVBLNUdyci13V1V1eFVfQjRrTjlCVEhsMTk1SEhhcEpLdHFQUU5tUFBmaFJqS3E3SVVvRmh0cjYwQnl4MldHUHdkN1UweU9rSzlpd3BRYlVQVF9KaUs3a1JncVZBbDZ2c05HQ1N4bkg0Zm9LaUdoQ245QW9QbEJNVTlQaE1WMTlWeg?oc=5",
@@ -42,14 +52,14 @@
       "summary": "University High School (San Francisco, CA) Girls Soccer MaxPreps"
     },
     {
-      "id": "feed-QW5kcmV3IEhpbGwgdnMgU2FuIEpv",
-      "title": "Andrew Hill vs San Jose - Boys Junior Varsity Soccer 02/12/2027 | Watch Live & On Demand",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVkE3NUpqOWg0RUE1S244bjB5Nnh3Z1RkYzM3R3hkcmJNRERIRE1BaXA2Q3IwaDh3aE0tWEFwcnJKcmYxejJNeUZ5a1hJWG1iVHE5RlNoZVV6Zi1jUGRFRklrXzF1enB1NWFuWjZhOHVvZV8tTUhSZWcyU3NjM2ExUExxMWwtNVNKbFpSWQ?oc=5",
-      "source": "NFHS Network",
+      "id": "feed-S0lQUCBTYW4gSm9zZSBDb2xsZWdp",
+      "title": "KIPP San Jose Collegiate High School (CA) Girls Soccer",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR1BXZnI2dUdFQmNFVFRYaEZxMUFGSHQyeDA4bmxLeHZ4R0QyV2p3SzJTY3oxTGFPNzdaanJvT1BmUnJrRTAzTDB2dzFKbjB6YXVWX0pya0Q2Ni1aY1JzX3dOLWVkbmZsV0haekQxZ2JHRHZSMklXRWE5em04ZDZtU0xXVlpFNjhRUWtKWmVPUQ?oc=5",
+      "source": "MaxPreps",
       "sourceUrl": "https://news.google.com",
       "category": "local",
-      "date": "2026-12-06",
-      "summary": "Andrew Hill vs San Jose - Boys Junior Varsity Soccer 02/12/2027 | Watch Live & On Demand NFHS Network"
+      "date": "2026-12-05",
+      "summary": "KIPP San Jose Collegiate High School (CA) Girls Soccer MaxPreps"
     },
     {
       "id": "feed-RGVsIE1hciB2cyBTYW4gSm9zZSAt",
@@ -230,16 +240,6 @@
       "category": "local",
       "date": "2026-12-01",
       "summary": "SSF vs Burlingame - Girls Junior Varsity Soccer 11/30/2026 | Watch Live & On Demand NFHS Network"
-    },
-    {
-      "id": "feed-S0lQUCBTYW4gSm9zZSBDb2xsZWdp",
-      "title": "KIPP San Jose Collegiate High School (CA) Girls Soccer",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR1BXZnI2dUdFQmNFVFRYaEZxMUFGSHQyeDA4bmxLeHZ4R0QyV2p3SzJTY3oxTGFPNzdaanJvT1BmUnJrRTAzTDB2dzFKbjB6YXVWX0pya0Q2Ni1aY1JzX3dOLWVkbmZsV0haekQxZ2JHRHZSMklXRWE5em04ZDZtU0xXVlpFNjhRUWtKWmVPUQ?oc=5",
-      "source": "MaxPreps",
-      "sourceUrl": "https://news.google.com",
-      "category": "local",
-      "date": "2026-11-25",
-      "summary": "KIPP San Jose Collegiate High School (CA) Girls Soccer MaxPreps"
     }
   ]
 }
