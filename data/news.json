@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T17:45:55.469Z",
+  "lastUpdated": "2026-12-20T17:52:44.460Z",
   "items": [
     {
       "id": "feed-QmF5IEFyZWEgQ2hyaXN0aWFuIEJy",
@@ -10,6 +10,16 @@
       "category": "local",
       "date": "2026-12-19",
       "summary": "Bay Area Christian Broncos Boys Soccer (League City, TX) Schedule Sports Illustrated"
+    },
+    {
+      "id": "feed-SENZQSB2cyBCYXkgQXJlYSBDaHJp",
+      "title": "HCYA vs Bay Area Christian Boys Soccer - Dec 4, 2026",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeGFZWVBRcWptUVNHTUNzYTlhU2tJMF95UjJ5TUtsMmN6OEVyaE9DcWFsVTEyWDV0c21fOWtCeVhCRFF5MEJtdFdlTmdzLU1vdjlQNGxVZXBxcUl3YUs2RnhiQVBtWmpxdEpfbDk2cmZKREcxYlkyeHhtMm9ULVRKTzhOc0VRTy1pb1ZWT1lnZ05jeGt3?oc=5",
+      "source": "Sports Illustrated",
+      "sourceUrl": "https://news.google.com",
+      "category": "local",
+      "date": "2026-12-19",
+      "summary": "HCYA vs Bay Area Christian Boys Soccer - Dec 4, 2026 Sports Illustrated"
     },
     {
       "id": "feed-Q2xhc3Mgb2YgMjAyODogR2lybHMg",
@@ -230,16 +240,6 @@
       "category": "local",
       "date": "2026-12-05",
       "summary": "Event Guide: Your complete guide to the 2026-2027 Cal North State Cup in Ripon,CA Cal North Soccer"
-    },
-    {
-      "id": "feed-SG9tZXN0ZWFkIHZzIFdoaXRlZmlz",
-      "title": "Homestead vs Whitefish Bay - Boys Junior Varsity Soccer 10/05/2027 | Watch Live & On Demand",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY3dqdHI5cTlzU294WFNxVXE5TmtjdmNwdXpXNVk0bHdQZlBMUG44SWE5Zll5RGNidlUxY0Etdm5sVDFfZXdKREJvcTZkN0xsT19HWGs5a0VvNDdUM0dINnNxa2FUVjJlRE1oN19aMDhPc2x5VDlUMWtJczNrQmt6TE92S200Z00?oc=5",
-      "source": "NFHS Network",
-      "sourceUrl": "https://news.google.com",
-      "category": "local",
-      "date": "2026-12-05",
-      "summary": "Homestead vs Whitefish Bay - Boys Junior Varsity Soccer 10/05/2027 | Watch Live & On Demand NFHS Network"
     }
   ]
 }
