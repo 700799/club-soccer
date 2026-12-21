@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T17:52:44.460Z",
+  "lastUpdated": "2026-12-21T21:46:23.072Z",
   "items": [
     {
       "id": "feed-QmF5IEFyZWEgQ2hyaXN0aWFuIEJy",
@@ -22,6 +22,16 @@
       "summary": "HCYA vs Bay Area Christian Boys Soccer - Dec 4, 2026 Sports Illustrated"
     },
     {
+      "id": "feed-Q2FsaWZvcm5pYSBIaWdoIFNjaG9v",
+      "title": "California High School (San Ramon, CA) Girls Soccer",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZklwZzc2OGlQWHpZOXBJbVl4RjhGc2xPSnpGcThYSWF5NTRjcEE3anlWbzdzMlhQaThxMTIyeU1CczVwMjRUQzNYQkNPNWhtN3p3UzVVX3hDMXZidGkzRTdiZHVobHZhcVl3ZzN4bzRVc1o5M2NkLUc1a3pETHA3T0ItVzg5QQ?oc=5",
+      "source": "MaxPreps",
+      "sourceUrl": "https://news.google.com",
+      "category": "local",
+      "date": "2026-12-18",
+      "summary": "California High School (San Ramon, CA) Girls Soccer MaxPreps"
+    },
+    {
       "id": "feed-Q2xhc3Mgb2YgMjAyODogR2lybHMg",
       "title": "Class of 2028: Girls soccer commitments from New England",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYkhaamdLN3NlaG41Y1p4RzVZelk2MFM4c0hNcC1jdXh3TTE3RzdYay15Y2tRcTZTLWZkOGR5S1NROFpTblY5X25tbVJXX0h5bGQ2akNaM3o2THRPYWVEWVR2UjdvdDNIQ0Mzc2cwNklCOXNkOWtfVG9pclJYQ2l3Q2dveDZ6LTZ0ZVdLdXNjVQ?oc=5",
@@ -30,6 +40,16 @@
       "category": "national",
       "date": "2026-12-18",
       "summary": "Class of 2028: Girls soccer commitments from New England New England Soccer Journal"
+    },
+    {
+      "id": "feed-TGVpZ2ggSGlnaCBTY2hvb2wgKFNh",
+      "title": "Leigh High School (San Jose, CA) Girls Soccer",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lRmhOVnhRbHpNNFRUNS1Vak1wN0hJSnhVTFZGU05lT19iVDROb3BjMUo0eWNMU0pOaWo3Nk55dWF6M0tJYjFKOHhWc1UtX2JORXFpYm41SVMxMFA5Y3lTeG9TdUJiM1hjOXhxWTNZQjczWUhBa2VVZG9Pa0dMUQ?oc=5",
+      "source": "MaxPreps",
+      "sourceUrl": "https://news.google.com",
+      "category": "local",
+      "date": "2026-12-17",
+      "summary": "Leigh High School (San Jose, CA) Girls Soccer MaxPreps"
     },
     {
       "id": "feed-VVMgWW91dGggU29jY2VyIEdpcmxz",
@@ -220,26 +240,6 @@
       "category": "local",
       "date": "2026-12-06",
       "summary": "Andrew Hill vs San Jose - Boys Junior Varsity Soccer 02/12/2027 | Watch Live & On Demand NFHS Network"
-    },
-    {
-      "id": "feed-VW5pdmVyc2l0eSBIaWdoIFNjaG9v",
-      "title": "University High School (San Francisco, CA) Girls Soccer",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOGtjRVBLNUdyci13V1V1eFVfQjRrTjlCVEhsMTk1SEhhcEpLdHFQUU5tUFBmaFJqS3E3SVVvRmh0cjYwQnl4MldHUHdkN1UweU9rSzlpd3BRYlVQVF9KaUs3a1JncVZBbDZ2c05HQ1N4bkg0Zm9LaUdoQ245QW9QbEJNVTlQaE1WMTlWeg?oc=5",
-      "source": "MaxPreps",
-      "sourceUrl": "https://news.google.com",
-      "category": "local",
-      "date": "2026-12-06",
-      "summary": "University High School (San Francisco, CA) Girls Soccer MaxPreps"
-    },
-    {
-      "id": "feed-RXZlbnQgR3VpZGU6IFlvdXIgY29t",
-      "title": "Event Guide: Your complete guide to the 2026-2027 Cal North State Cup in Ripon,CA",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmg3VGJ6clluXzROWG9abUdtQnVsUnVoM2xRWkpCeVROVThETHAteXM5Y2xQQXZBOGhudmFJeHZ3WHhZTHJsZklnZU1aQ05BZlRLYWxMbTMzY2lMUkdUWUZxR0tQcGYzd0tmc25ieHZwWWxpRXAzTnZFTW9oQnBrYmhQWWNGd1RmaEdmb2JMNGhzZVlQOVN1Ylc0WFROTjF2VlQzcEVmSHNxWVJ6LUHSAb4BQVVfeXFMUEZ6VVBYVzYtR0YxWENCa0V2dk5YSlVJWEM5Q2cwRFIyQll0dGcwOU9mOU1keHoxVU5aRGpicmlTTjVYSTlUWmR3UEZQN0ZkSFItOFBkbkFGNGR1WVpIVlRWNTRqUE5EdVNnbHRvT3k5Z2ZwMDVnVkZWUHN6SWRSUkhkNHNfNFVQX1V1V0ZaTzhhM1dVa2JhLU5QY0ZzOGgtWE9JQzVwckRIY25xYUxrNnRzb2FuUEhKMjVVVEVzUQ?oc=5",
-      "source": "Cal North Soccer",
-      "sourceUrl": "https://news.google.com",
-      "category": "local",
-      "date": "2026-12-05",
-      "summary": "Event Guide: Your complete guide to the 2026-2027 Cal North State Cup in Ripon,CA Cal North Soccer"
     }
   ]
 }
