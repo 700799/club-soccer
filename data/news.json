@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T18:32:11.874Z",
+  "lastUpdated": "2026-12-28T23:27:38.261Z",
   "items": [
     {
       "id": "feed-RnVuZHJhaXNlZCByb2FkIHRyaXAg",
@@ -22,16 +22,6 @@
       "summary": "Leigh High School (San Jose, CA) Girls Soccer MaxPreps"
     },
     {
-      "id": "feed-Q2FsaWZvcm5pYSBIaWdoIFNjaG9v",
-      "title": "California High School (San Ramon, CA) Girls Soccer",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZklwZzc2OGlQWHpZOXBJbVl4RjhGc2xPSnpGcThYSWF5NTRjcEE3anlWbzdzMlhQaThxMTIyeU1CczVwMjRUQzNYQkNPNWhtN3p3UzVVX3hDMXZidGkzRTdiZHVobHZhcVl3ZzN4bzRVc1o5M2NkLUc1a3pETHA3T0ItVzg5QQ?oc=5",
-      "source": "MaxPreps",
-      "sourceUrl": "https://news.google.com",
-      "category": "local",
-      "date": "2026-12-23",
-      "summary": "California High School (San Ramon, CA) Girls Soccer MaxPreps"
-    },
-    {
       "id": "feed-U2NoZWR1bGUgLSBCcmFuaGFtIEJy",
       "title": "Schedule - Branham Bruins (San Jose, CA) Girls Soccer 26-27",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLWQ2LVJlN3VqdXZuUmVRYlV0aWNnbGUzbF9fRXpZX0EtTlFqSkhDVDZISEVkVVVHRnZuT3g2TTl2Vk9BelphWVA4NVN2REVTUlp0TnhobUFETzZjNm5tU1M5cUJKOWdfWHVlOENPbUVSX1VqaGlJVWpsSThXdU8xZDA5M1hYa1c3?oc=5",
@@ -40,6 +30,16 @@
       "category": "local",
       "date": "2026-12-23",
       "summary": "Schedule - Branham Bruins (San Jose, CA) Girls Soccer 26-27 MaxPreps"
+    },
+    {
+      "id": "feed-Q2FsaWZvcm5pYSBIaWdoIFNjaG9v",
+      "title": "California High School (San Ramon, CA) Girls Soccer",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZklwZzc2OGlQWHpZOXBJbVl4RjhGc2xPSnpGcThYSWF5NTRjcEE3anlWbzdzMlhQaThxMTIyeU1CczVwMjRUQzNYQkNPNWhtN3p3UzVVX3hDMXZidGkzRTdiZHVobHZhcVl3ZzN4bzRVc1o5M2NkLUc1a3pETHA3T0ItVzg5QQ?oc=5",
+      "source": "MaxPreps",
+      "sourceUrl": "https://news.google.com",
+      "category": "local",
+      "date": "2026-12-23",
+      "summary": "California High School (San Ramon, CA) Girls Soccer MaxPreps"
     },
     {
       "id": "feed-UGxheWVycyB0byBXYXRjaDogRUNO",
@@ -112,6 +112,16 @@
       "summary": "HCYA vs Bay Area Christian Boys Soccer - Dec 4, 2026 Sports Illustrated"
     },
     {
+      "id": "feed-U2NoZWR1bGUgLSBOb3J0aGVhc3Qg",
+      "title": "Schedule - Northeast Hurricanes (Oakland Park, FL) Girls Soccer 26-27",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX2FEaTdFdWZHMnlHdzJHRDVBSXM2RzhSSkpjOW1MbGFxZk5MU1loMmpoZy1aTG1QdkNsQy1objIwNE8ycHFaT3BHQUJ6NWEtZkNTTmhWazNtaFFfRG5MMnB3eS1lWEZEZ201Mm5VZEVUNGJ1a3hEYUpvcndyUTdxSmNXQ1FFa0xHNjNqalpPWllVVklZVVE?oc=5",
+      "source": "MaxPreps",
+      "sourceUrl": "https://news.google.com",
+      "category": "local",
+      "date": "2026-12-17",
+      "summary": "Schedule - Northeast Hurricanes (Oakland Park, FL) Girls Soccer 26-27 MaxPreps"
+    },
+    {
       "id": "feed-VVMgWW91dGggU29jY2VyIEdpcmxz",
       "title": "US Youth Soccer Girls ODP National Select Team rosters revealed for 2027",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWpWR2M5Q1I1MHVBeHhyaW1ZUWRMZjdlUGI5aUJqTVlWQjNJMDd0T29yME5oTVp4N3RsV2E5N2ZCV1RTQ1ZkTXplckJ0RmFXWWZwLVJ2TjJhZmFYdk92bkJiMTF6cWxXRXdGZkJJMkM3REpTYWloYWNvbW9HWHlkbkI5d2QtcDQ4VzIwNHdUNU9rTVB3NFdPSW5OYlF4Q0k2MGp5bVVVM0k?oc=5",
@@ -172,16 +182,6 @@
       "summary": "El Camino High School (Sacramento, CA) Girls Soccer MaxPreps"
     },
     {
-      "id": "feed-U2FjcmFtZW50byBub25wcm9maXQg",
-      "title": "Sacramento nonprofit youth soccer club sued over trademark dispute",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOWFBU0hrMi1Ia2xCOWNBTHdhM3lBb0ZmYjFrVzFMSm15Q2RWYXc3RHNmVnFCM0FrcUl0dHR4cEJQc3hRXzdOYWZQX016Yjl1b3NqZlR1TU5XeDJjeE1CQ2ZiOE5JR3RBYThDVHRhaHo2akZqdEtUUjR1ZUttM0dxRFdQVm0xa3hDVk9UOA?oc=5",
-      "source": "KCRA",
-      "sourceUrl": "https://news.google.com",
-      "category": "local",
-      "date": "2026-12-12",
-      "summary": "Sacramento nonprofit youth soccer club sued over trademark dispute KCRA"
-    },
-    {
       "id": "feed-Tm9yY28gU29jY2VyIEdyb3VwIExl",
       "title": "Norco Soccer Group Legends FC Sues Sacramento Nonprofit Legends Soccer Club Over Trademark",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM1poY2JXZWwzelFJTXRGanFHM1ZxN29haFdOQ0dLY0NtWUdTaGhhNWJJZElBb2x1by1NVjhhZUlNdlJ1MUpOTVhIc1hacFZBQUNMU2ZqNG1UUnNUQjcwNnNEdWREUkFIOVVqdFJldV9yQXpOYmlvZEZ0NmdFbFBKRHF3NVQtYmRXTnlrR2t3RGEwczkwYzUtMnF5MkMwYldYVmNzVw?oc=5",
@@ -190,6 +190,16 @@
       "category": "local",
       "date": "2026-12-12",
       "summary": "Norco Soccer Group Legends FC Sues Sacramento Nonprofit Legends Soccer Club Over Trademark Wisevoter"
+    },
+    {
+      "id": "feed-U2FjcmFtZW50byBub25wcm9maXQg",
+      "title": "Sacramento nonprofit youth soccer club sued over trademark dispute",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOWFBU0hrMi1Ia2xCOWNBTHdhM3lBb0ZmYjFrVzFMSm15Q2RWYXc3RHNmVnFCM0FrcUl0dHR4cEJQc3hRXzdOYWZQX016Yjl1b3NqZlR1TU5XeDJjeE1CQ2ZiOE5JR3RBYThDVHRhaHo2akZqdEtUUjR1ZUttM0dxRFdQVm0xa3hDVk9UOA?oc=5",
+      "source": "KCRA",
+      "sourceUrl": "https://news.google.com",
+      "category": "local",
+      "date": "2026-12-11",
+      "summary": "Sacramento nonprofit youth soccer club sued over trademark dispute KCRA"
     },
     {
       "id": "feed-T2FrbGFuZCBIaWdoIFNjaG9vbCAo",
@@ -230,16 +240,6 @@
       "category": "local",
       "date": "2026-12-08",
       "summary": "Andrew Hill vs Independence - Girls Junior Varsity Soccer 12/10/2026 | Watch Live & On Demand NFHS Network"
-    },
-    {
-      "id": "feed-Tm9ydGhsYW5kIEJveXMgU29jY2Vy",
-      "title": "Northland Boys Soccer Wins Home Tournament, Banos Leads Way",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbXB0TzZ6dmIzb3FiR0ZHbnFlYW9YRGhScDVPVGVKazN1bHlDa2ROYmNncTNGa0RsNmxwME1DYjJrZy12SVZmdGx3d3dNbTdNWkZjOU5EMTVzRktNQk00eTIzUDE1YkZueEVrMGMxUGtmd2NZa3lQTEs1bnVMVG9Fc0pUbkRJMmhaTjdLYW5IeDU1NU85MDVj?oc=5",
-      "source": "BVM Sports",
-      "sourceUrl": "https://news.google.com",
-      "category": "local",
-      "date": "2026-12-07",
-      "summary": "Northland Boys Soccer Wins Home Tournament, Banos Leads Way BVM Sports"
     }
   ]
 }
